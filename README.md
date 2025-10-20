@@ -22,9 +22,13 @@ Node.js + Express + MongoDB backend for Resume Building & Career Ecosystem.
 
 ## Tools & Technologies Used
 -Node.js + Express.js → RESTful API development
+
 -MongoDB + Mongoose → Schema-based data modeling
+
 -JWT + bcrypt → Secure authentication and role-based access control
+
 -dotenv, cors, morgan → Environment config, security, and logging
+
 -Postman → API testing and documentation
 
 ## Improve
