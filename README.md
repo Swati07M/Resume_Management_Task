@@ -29,8 +29,13 @@ Node.js + Express + MongoDB backend for Resume Building & Career Ecosystem.
 
 ## Improve
 1.Implement an AI-based resume summary generator that auto-creates professional overviews based on achievements and skills.
+
 2.Add webhook signature verification and rate-limiting to secure integrations.
+
 3.Build a PDF resume generator endpoint using templates.
+
 4.Add unit and integration tests using Jest & Supertest.
+
 5.Develop a frontend dashboard for users and admins to visualize and manage resumes dynamically.
+
 6.Authentication: current JWT short tokens; for production consider refresh tokens usage.
